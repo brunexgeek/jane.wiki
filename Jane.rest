@@ -1,0 +1,53 @@
+Jane is a `TypeScript <https://www.typescriptlang.org>`_-based programming language that translates to C99, allowing you to generate a native executable/library. Since it produces C source code, you can run Jane programs on almost any platform that has a C99-compatible compiler, such as GNU/Linux, Windows and even a web browser (via WebAssembly). 
+
+Jane has many similarities to TypeScript, particularly in syntax. However, there are some important differences: 
+
+- Jane requires explicit typing (for now);
+- Jane always perform type checking; in TypeScript this is optional;
+- Jane does not support the `any` type and includes more primitive types (see below);
+- Every class in Jane that doesn't explicitly specify a parent (via the `extends` keyword) will extend from `Object`. 
+
+Primitive types
+---------------
+
+.. list-table:: 
+   :widths: 15 10 30
+   :header-rows: 1
+
+   * - Type
+     - Bits
+     - C99 equivalent
+   * - byte
+     - 8
+     - int8_t
+   * - short
+     - 16
+     - int16_t
+   * - int
+     - 32
+     - int32_t
+   * - long
+     - 64
+     - int64_t
+   * - ubyte
+     - 8
+     - uint8_t
+   * - ushort
+     - 16
+     - uint16_t
+   * - uint
+     - 32
+     - uint32_t
+   * - ulong
+     - 64
+     - uint64_t
+   * - char
+     - 16
+     - uint16_t
+   * - boolean
+     - 8
+     - uint8_t
+   * - string
+     - n/a
+     - const char *
+
