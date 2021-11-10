@@ -1,6 +1,6 @@
 Jane is a `TypeScript <https://www.typescriptlang.org>`_-based programming language that translates to C99, allowing you to generate a native executable/library. Since it produces C source code, you can run Jane programs on almost any platform that has a C99-compatible compiler, such as GNU/Linux, Windows and even a web browser (via WebAssembly).
 
-Jane has many similarities to TypeScript, particularly in syntax, but there are some important differences you have to consider when implementing in Jane. For a list of differences between the two languages, see section `Differences from TypeScript <https://github.com/brunexgeek/jane/wiki/Home#differences-from-typescript>`.
+Jane has many similarities to TypeScript, particularly in syntax, but there are some important differences you have to consider when implementing in Jane. For a list of differences between the two languages, see section `Differences from TypeScript <https://github.com/brunexgeek/jane/wiki#differences-from-typescript>`_.
 
 Differences from TypeScript
 ---------------------------
@@ -8,7 +8,7 @@ Differences from TypeScript
 The following table contains a non-exhaustive list of differences between TypeScript and Jane.
 
 .. list-table::
-    :widths: 15 10 30
+    :widths: 20 40 40
     :header-rows: 1
 
     * - Aspect
@@ -85,4 +85,3 @@ Primitive types
    * - string
      - n/a
      - const char *
-
