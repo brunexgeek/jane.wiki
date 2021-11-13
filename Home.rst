@@ -33,14 +33,14 @@ The following table contains a non-exhaustive list of differences between TypeSc
 
 Also, the following features/idioms are not supported by Jane. Some of it may be supported in the future.
 
-- Object types
-- Type aliases
+- `Object types <https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#object-types>`_
 - Anonymous functions
+- `Type aliases <https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-aliases>`_
 - Arrow functions
-- Union types
-- Literal types
-- Generic classes
-- Class expressions
+- `Union types <https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types>`_
+- `Literal types <https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#literal-types>`_
+- Generics
+- `Class expressions <https://www.typescriptlang.org/docs/handbook/2/classes.html#class-expressions>`_
 
 Primitive types
 ---------------
