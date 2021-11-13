@@ -46,42 +46,54 @@ Primitive types
 ---------------
 
 .. list-table::
-   :widths: 15 10 30
+   :widths: 20 10 35 35
    :header-rows: 1
 
    * - Type
      - Bits
-     - C99 equivalent
+     - Max. value
+     - Min. value
    * - byte
      - 8
-     - int8_t
+     - -128
+     - +127
    * - short
      - 16
-     - int16_t
+     - -32,768
+     - +32,767
    * - int
      - 32
-     - int32_t
+     - -2,147,483,648
+     - +2,147,483,647
    * - long
      - 64
-     - int64_t
+     - -9,223,372,036,854,775,808
+     - +9,223,372,036,854,775,807
    * - ubyte
      - 8
-     - uint8_t
+     - 0
+     - 255
    * - ushort
      - 16
-     - uint16_t
+     - 0
+     - 65535
    * - uint
      - 32
-     - uint32_t
+     - 0
+     - 4,294,967,295
    * - ulong
      - 64
-     - uint64_t
+     - 0
+     - 18,446,744,073,709,551,615
    * - char
-     - 16
-     - uint16_t
+     - 32
+     - 0
+     - 4,294,967,295
    * - boolean
      - 8
-     - uint8_t
+     - n/a
+     - n/a
    * - string
      - n/a
-     - const char *
+     - n/a
+     - n/a
